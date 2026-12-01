@@ -43,7 +43,7 @@
 | [epi-samsung-tizenWebsocket](https://github.com/PepperDash/epi-samsung-tizenWebsocket) | v1.1.0 | v1.1.0 | 2.12.1 | 2.12.1 |
 | [epi-slack-app](https://github.com/PepperDash/epi-slack-app) | v1.0.0 | v1.0.0 | 2.24.4 | 2.24.4 |
 | [epi-sony-bravia](https://github.com/PepperDash/epi-sony-bravia) | v2.7.0 | v3.0.0-feature-v3-mig... | 2.20.0 | 2.20.0 |
-| [epi-symetrix-dsp](https://github.com/PepperDash/epi-symetrix-dsp) | v2.0.1 | v2.0.1 | 2.29.0 | 2.29.0 |
+| [epi-symetrix-dsp](https://github.com/PepperDash/epi-symetrix-dsp) | v2.0.1 | v3.0.0-feature-migrat... | 2.29.0 | 2.29.0 |
 | [epi-udm-cws](https://github.com/PepperDash/epi-udm-cws) | v1.4.1 | v1.4.1 | 2.24.0 | 2.24.0 |
 | [epi-utilities-customvalues](https://github.com/PepperDash/epi-utilities-customvalues) | v1.2.0 | v2.0.0-feat-v3-migrat... | 2.5.1 | 2.15.0 |
 | [epi-utilities-devicemonitor](https://github.com/PepperDash/epi-utilities-devicemonitor) | v2.0.0 | v2.0.1-feature-swap-i... | 2.4.4 | 2.4.4 |
