@@ -90,7 +90,7 @@
 
 | Repository                          | Release | Build Output | Min Essentials | Package Version |
 |-------------------------------------|---------|--------------|----------------|----------------|
-| [epi-1beyond-automate-vx](https://github.com/PepperDash/epi-1beyond-automate-vx) | v3.0.0 | v3.1.0-feat-expose-se... | 3.0.0... | 3.0.0... |
+| [epi-1beyond-automate-vx](https://github.com/PepperDash/epi-1beyond-automate-vx) | v3.0.0 | v3.1.0-feature-comm-m... | 3.0.0... | 3.0.0... |
 | [epi-axis-camera](https://github.com/PepperDash/epi-axis-camera) | N/A | v3.0.0-feat-axis-came... | N/A | N/A |
 | [epi-biamp-tesira](https://github.com/PepperDash/epi-biamp-tesira) | v4.6.1 | v4.6.1 | 3.0.0... | 3.0.0... |
 | [epi-contemporaryresearch-tuner](https://github.com/PepperDash/epi-contemporaryresearch-tuner) | v2.0.0 | v2.0.0 | 3.0.0 | N/A |
