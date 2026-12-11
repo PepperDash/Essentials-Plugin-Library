@@ -76,7 +76,7 @@
 | [epi-panasonic-display](https://github.com/PepperDash/epi-panasonic-display) | v1.2.0 | v1.3.0-feature-essent... | 1.5.0 | 1.16.1 |
 | [epi-pjlink](https://github.com/PepperDash/epi-pjlink) | N/A | N/A | 1.8.1 | 1.10.2 |
 | [epi-purelinkav-switcher](https://github.com/PepperDash/epi-purelinkav-switcher) | 1.1.1 | 2.0.0-feature-migrate... | 1.5.5 | 1.9.0 |
-| [epi-sharp-display](https://github.com/PepperDash/epi-sharp-display) | v1.0.4 | v1.0.6-feature-4-seri... | 1.9.1 | 1.9.1 |
+| [epi-sharp-display](https://github.com/PepperDash/epi-sharp-display) | v1.0.4 | v1.1.0-feature-video-... | 1.9.1 | 1.9.1 |
 | [epi-shure-mxw](https://github.com/PepperDash/epi-shure-mxw) | 2.1.1 | v3.0.0-feature-4-seri... | 1.6.6 | 1.15.5 |
 | [epi-shure-ulxd](https://github.com/PepperDash/epi-shure-ulxd) | 2.0.0 | 2.0.0 | 1.12.0 | 1.12.0 |
 | [epi-tripleplay-server](https://github.com/PepperDash/epi-tripleplay-server) | v1.0.5 | v3.0.0-feature-v3-mig... | 1.9.1 | 1.9.1 |
