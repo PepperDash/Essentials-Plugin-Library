@@ -94,7 +94,7 @@
 | [epi-axis-camera](https://github.com/PepperDash/epi-axis-camera) | N/A | v3.0.0-feat-axis-came... | N/A | N/A |
 | [epi-biamp-tesira](https://github.com/PepperDash/epi-biamp-tesira) | v4.6.1 | v4.6.1 | 3.0.0... | 3.0.0... |
 | [epi-contemporaryresearch-tuner](https://github.com/PepperDash/epi-contemporaryresearch-tuner) | v2.0.0 | v2.0.0 | 3.0.0 | N/A |
-| [epi-crestron-fusion](https://github.com/PepperDash/epi-crestron-fusion) | v3.0.0 | v3.0.0 | 3.0.0... | 3.0.0... |
+| [epi-crestron-fusion](https://github.com/PepperDash/epi-crestron-fusion) | v3.0.0 | v3.1.0-feature-device... | 3.0.0... | 3.0.0... |
 | [epi-extron-mgp](https://github.com/PepperDash/epi-extron-mgp) | v1.0.0 | v1.0.0 | 3.0.0... | 3.0.0... |
 | [epi-genelec-smart-ip](https://github.com/PepperDash/epi-genelec-smart-ip) | v1.0.0 | v1.1.0-test-v3-valida... | 3.0.0... | 3.0.0... |
 | [epi-lutron-quantum](https://github.com/PepperDash/epi-lutron-quantum) | v3.0.0 | v4.0.0-feature-multi-... | 3.0.0... | 3.0.0... |
