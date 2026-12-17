@@ -34,7 +34,7 @@
 | [epi-lg-display](https://github.com/PepperDash/epi-lg-display) | v2.9.0 | v3.0.0-fix-v3-minimum... | 2.16.0 | 1.9.0 |
 | [epi-megapixel-helios](https://github.com/PepperDash/epi-megapixel-helios) | v2.0.0 | v3.0.0-fix-tolerate-u... | 2.43.0 | 2.43.0 |
 | [epi-nec-common-ascii](https://github.com/PepperDash/epi-nec-common-ascii) | v1.0.2 | v2.0.0-fix-v3-lamp-ho... | 2.24.4 | 2.24.4 |
-| [epi-nec-display](https://github.com/PepperDash/epi-nec-display) | v2.1.0 | v3.0.0-fix-duplicate-... | 2.5.1 | 1.16.1 |
+| [epi-nec-display](https://github.com/PepperDash/epi-nec-display) | v2.1.0 | v3.0.0-fix-power-feed... | 2.5.1 | 1.16.1 |
 | [epi-netgear-cli](https://github.com/PepperDash/epi-netgear-cli) | v1.4.0 | v2.0.0-feature-v3-mig... | 2.29.... | 2.29.... |
 | [epi-optisigns-graphql](https://github.com/PepperDash/epi-optisigns-graphql) | v1.0.0 | v1.0.0 | 2.24.4 | 2.24.4 |
 | [epi-panasonic-projector](https://github.com/PepperDash/epi-panasonic-projector) | v1.3.1 | v1.3.1 | 2.10.0 | 1.11.1 |
@@ -91,7 +91,7 @@
 | Repository                          | Release | Build Output | Min Essentials | Package Version |
 |-------------------------------------|---------|--------------|----------------|----------------|
 | [epi-1beyond-automate-vx](https://github.com/PepperDash/epi-1beyond-automate-vx) | v3.0.0 | v3.1.0-feature-comm-m... | 3.0.0... | 3.0.0... |
-| [epi-axis-camera](https://github.com/PepperDash/epi-axis-camera) | N/A | v3.0.0-feat-axis-came... | N/A | N/A |
+| [epi-axis-camera](https://github.com/PepperDash/epi-axis-camera) | N/A | v3.0.0-feat-decoder2-... | N/A | N/A |
 | [epi-biamp-tesira](https://github.com/PepperDash/epi-biamp-tesira) | v4.6.1 | v4.6.1 | 3.0.0... | 3.0.0... |
 | [epi-contemporaryresearch-tuner](https://github.com/PepperDash/epi-contemporaryresearch-tuner) | v2.0.0 | v2.0.0 | 3.0.0 | N/A |
 | [epi-crestron-fusion](https://github.com/PepperDash/epi-crestron-fusion) | v3.0.0 | v3.1.0-feature-device... | 3.0.0... | 3.0.0... |
@@ -99,6 +99,6 @@
 | [epi-genelec-smart-ip](https://github.com/PepperDash/epi-genelec-smart-ip) | v1.0.0 | v1.1.0-test-v3-valida... | 3.0.0... | 3.0.0... |
 | [epi-lutron-quantum](https://github.com/PepperDash/epi-lutron-quantum) | v3.0.0 | v4.0.0-feature-multi-... | 3.0.0... | 3.0.0... |
 | [epi-panopto-cloud](https://github.com/PepperDash/epi-panopto-cloud) | v2.0.0 | v2.1.0-fix-poll-relia... | 3.0.0... | 3.0.0... |
-| [epi-qsc-qsysdsp](https://github.com/PepperDash/epi-qsc-qsysdsp) | v4.1.0 | v4.1.0 | 3.0.0... | 3.0.0... |
+| [epi-qsc-qsysdsp](https://github.com/PepperDash/epi-qsc-qsysdsp) | v4.1.0 | v4.2.0-selector-block... | 3.0.0... | 3.0.0... |
 | [epi-snapone-wattbox](https://github.com/PepperDash/epi-snapone-wattbox) | v1.0.0 | v1.0.0 | 3.0.0... | 1.12.2 |
 | [epi-wyrestorm-networkHD](https://github.com/PepperDash/epi-wyrestorm-networkHD) | v1.1.0 | v1.1.0 | 3.0.0... | 3.0.0... |
