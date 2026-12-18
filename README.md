@@ -4,8 +4,8 @@
 | Metric                 | Count |
 |------------------------|-------|
 | Total repos            | 79 |
-| Total Essentials v1    | 29 |
-| Total Essentials v2    | 38 |
+| Total Essentials v1    | 28 |
+| Total Essentials v2    | 39 |
 | Total Essentials N/A   | 1 |
 
 
@@ -25,7 +25,8 @@
 | [epi-crestron-nvx](https://github.com/PepperDash/epi-crestron-nvx) | v3.15.2 | v4.0.0-v4-refactor.3 | 2.42.3 | 2.42.3 |
 | [epi-dalite-scb200](https://github.com/PepperDash/epi-dalite-scb200) | N/A | v1.0.0-feature-initia... | 2.12.1 | 2.12.1 |
 | [epi-dsan-limitimer](https://github.com/PepperDash/epi-dsan-limitimer) | v1.1.0 | v2.0.0-feature-v3-mig... | 2.8.0 | 2.8.0 |
-| [epi-epson-projector](https://github.com/PepperDash/epi-epson-projector) | v3.4.0 | v4.0.0-feature-v3-mig... | 2.4.7 | 2.4.7 |
+| [epi-dsp-shure](https://github.com/PepperDash/epi-dsp-shure) | v2.0.0 | v2.0.0 | 2.42.4 | 2.42.4 |
+| [epi-epson-projector](https://github.com/PepperDash/epi-epson-projector) | v3.5.0 | v4.0.0-feature-v3-mig... | 2.4.7 | 2.4.7 |
 | [epi-essentials-mobile-control](https://github.com/PepperDash/epi-essentials-mobile-control) | v4.6.0 | v4.6.0 | 2.0.0... | 1.15.4 |
 | [epi-extron-quantum](https://github.com/PepperDash/epi-extron-quantum) | v1.0.2 | v1.0.3-hotfixUpdateOn... | 2.24.4 | 1.10.2 |
 | [epi-extron-xtp-switch](https://github.com/PepperDash/epi-extron-xtp-switch) | v2.0.0 | v2.0.0 | 2.12.4 | 1.6.9 |
@@ -68,7 +69,6 @@
 | [epi-crestron-dmmd6xN](https://github.com/PepperDash/epi-crestron-dmmd6xN) | 1.0.2 | v1.0.4-feature-4-seri... | 1.15.2 | 1.15.2 |
 | [epi-crestron-hdwp4k401c](https://github.com/PepperDash/epi-crestron-hdwp4k401c) | 1.0.1 | 1.0.2-beta-1 | 1.12.2 | 1.12.2 |
 | [epi-denton-cor-tap](https://github.com/PepperDash/epi-denton-cor-tap) | v1.0.0 | v1.0.0 | 1.9.0 | 1.9.6 |
-| [epi-dsp-shure](https://github.com/PepperDash/epi-dsp-shure) | v1.0.0 | v2.0.0-migration-v2.2 | 1.16.0 | 1.16.0 |
 | [epi-epiphan-pearl](https://github.com/PepperDash/epi-epiphan-pearl) | v1.0.1 | v3.0.0-fix-poll-relia... | 1.12.8 | 1.12.8 |
 | [epi-essentials-rooms](https://github.com/PepperDash/epi-essentials-rooms) | N/A | 0.1.0-rc-2 | 1.6.4 | 1.10.2 |
 | [epi-mersive-solstice](https://github.com/PepperDash/epi-mersive-solstice) | 1.1.0 | 1.1.1-beta-11 | 1.8.0 | 1.8.0 |
