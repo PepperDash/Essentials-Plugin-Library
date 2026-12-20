@@ -26,7 +26,7 @@
 | [epi-dalite-scb200](https://github.com/PepperDash/epi-dalite-scb200) | N/A | v1.0.0-feature-initia... | 2.12.1 | 2.12.1 |
 | [epi-dsan-limitimer](https://github.com/PepperDash/epi-dsan-limitimer) | v1.1.0 | v2.0.0-feature-v3-mig... | 2.8.0 | 2.8.0 |
 | [epi-dsp-shure](https://github.com/PepperDash/epi-dsp-shure) | v2.0.0 | v2.0.0 | 2.42.4 | 2.42.4 |
-| [epi-epson-projector](https://github.com/PepperDash/epi-epson-projector) | v3.5.0 | v4.0.0-feature-v3-mig... | 2.4.7 | 2.4.7 |
+| [epi-epson-projector](https://github.com/PepperDash/epi-epson-projector) | v3.5.0 | v4.0.0-fix-escvpnet-l... | 2.4.7 | 2.4.7 |
 | [epi-essentials-mobile-control](https://github.com/PepperDash/epi-essentials-mobile-control) | v4.6.0 | v4.6.0 | 2.0.0... | 1.15.4 |
 | [epi-extron-quantum](https://github.com/PepperDash/epi-extron-quantum) | v1.0.2 | v1.0.3-hotfixUpdateOn... | 2.24.4 | 1.10.2 |
 | [epi-extron-xtp-switch](https://github.com/PepperDash/epi-extron-xtp-switch) | v2.0.0 | v2.0.0 | 2.12.4 | 1.6.9 |
@@ -90,7 +90,7 @@
 
 | Repository                          | Release | Build Output | Min Essentials | Package Version |
 |-------------------------------------|---------|--------------|----------------|----------------|
-| [epi-1beyond-automate-vx](https://github.com/PepperDash/epi-1beyond-automate-vx) | v3.0.0 | v3.1.0-feature-comm-m... | 3.0.0... | 3.0.0... |
+| [epi-1beyond-automate-vx](https://github.com/PepperDash/epi-1beyond-automate-vx) | v3.0.0 | v3.1.0-fix-scenario-c... | 3.0.0... | 3.0.0... |
 | [epi-axis-camera](https://github.com/PepperDash/epi-axis-camera) | N/A | v3.0.0-feat-decoder2-... | N/A | N/A |
 | [epi-biamp-tesira](https://github.com/PepperDash/epi-biamp-tesira) | v4.6.1 | v4.6.1 | 3.0.0... | 3.0.0... |
 | [epi-contemporaryresearch-tuner](https://github.com/PepperDash/epi-contemporaryresearch-tuner) | v2.0.0 | v2.0.0 | 3.0.0 | N/A |
